@@ -1,0 +1,10 @@
+# Opt in to source files at the project root; never stage capture or runtime data.
+/*
+!/.gitignore
+!/*.py
+!/*.cmd
+!/README.md
+!/RGBD.md
+!/requirements.txt
+!/right.urdf
+!/urdf_license.txt
